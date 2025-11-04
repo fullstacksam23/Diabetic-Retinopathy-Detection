@@ -1,0 +1,4 @@
+Model,Accuracy,QWK,Params (M),Size (MB),Latency (ms),Best Epoch
+MobileNetV3-Large,0.8172,0.8922,4.21,16.15,6.35,8
+ResNet-50,0.8158,0.8872,23.52,89.92,11.27,9
+EfficientNet-B4,0.7804,0.8527,17.56,67.45,15.97,8
